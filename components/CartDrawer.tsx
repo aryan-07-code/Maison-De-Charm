@@ -83,7 +83,7 @@ export function CartDrawer() {
       <div className="flex-1" onClick={closeCart} />
 
       {/* Drawer Shell Panel */}
-      <div className="relative w-full md:w-[460px] max-h-[90vh] md:max-h-full md:h-full flex flex-col bg-surface-container-lowest rounded-t-[2.25rem] md:rounded-t-none md:rounded-l-[2.25rem] shadow-[0_-12px_44px_rgba(200,173,141,0.3)] overflow-hidden">
+      <div className="relative w-full md:w-[460px] max-h-[90vh] md:max-h-full md:h-full flex flex-col bg-surface-container-lowest rounded-t-[2.25rem] md:rounded-t-none md:rounded-l-[2.25rem] shadow-[0_-12px_44px_rgba(0,0,0,0.75)] overflow-hidden">
         {/* Top Decorative Pull Pill (Mobile) */}
         <div className="w-full pt-3 pb-1 flex flex-col items-center justify-center relative md:hidden">
           <div className="w-12 h-1 rounded-full bg-outline-variant/60" />
@@ -125,7 +125,7 @@ export function CartDrawer() {
         {/* Scrollable Cart Core */}
         <div className="flex-1 min-h-0 overflow-y-auto px-5 py-4 flex flex-col gap-5">
           {/* FAIRY GIFT PATH: Gamified Tier Sanctuary */}
-          <section className="shrink-0 relative w-full p-4 bg-gradient-to-b from-surface-container-low via-surface-container to-surface-container-low rounded-2xl border border-champagne/25 shadow-[0_8px_24px_-6px_rgba(200,173,141,0.22)] overflow-hidden">
+          <section className="shrink-0 relative w-full p-4 bg-gradient-to-b from-surface-container-low via-surface-container to-surface-container-low rounded-2xl border border-champagne/25 shadow-[0_8px_24px_-6px_rgba(0,0,0,0.5)] overflow-hidden">
             <div className="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-secondary-container/40 blur-2xl pointer-events-none" />
 
             <div className="flex items-center justify-between mb-2.5 relative z-10">
@@ -418,7 +418,7 @@ export function CartDrawer() {
               {unlockedTiers.map((gift) => (
                 <div
                   key={gift.id}
-                  className="relative p-3 rounded-2xl bg-gradient-to-r from-surface-container-low to-secondary-container/35 border border-champagne/30 flex gap-3 items-center shadow-[0_4px_16px_rgba(200,173,141,0.18)]"
+                  className="relative p-3 rounded-2xl bg-gradient-to-r from-surface-container-low to-secondary-container/35 border border-champagne/30 flex gap-3 items-center shadow-[0_4px_16px_rgba(0,0,0,0.45)]"
                 >
                   <div className="relative w-20 h-20 rounded-xl overflow-hidden shrink-0 bg-surface-variant">
                     <Image
@@ -487,7 +487,7 @@ export function CartDrawer() {
                     showToast("Wax-sealed calligraphy letter included ✦");
                   }
                 }}
-                className="w-5 h-5 accent-[#7A6148] rounded cursor-pointer shrink-0"
+                className="w-5 h-5 accent-[#d6dce7] rounded cursor-pointer shrink-0"
               />
             </label>
 
@@ -507,7 +507,7 @@ export function CartDrawer() {
         </div>
 
         {/* DRAWER STICKY FOOTER */}
-        <div className="px-5 pt-3.5 pb-5 pb-safe bg-surface-container-lowest border-t border-champagne/15 shadow-[0_-8px_24px_rgba(200,173,141,0.12)] flex flex-col gap-2.5">
+        <div className="px-5 pt-3.5 pb-5 pb-safe bg-surface-container-lowest border-t border-champagne/15 shadow-[0_-8px_24px_rgba(0,0,0,0.45)] flex flex-col gap-2.5">
           <div className="flex flex-col gap-1 text-xs">
             <div className="flex justify-between items-center text-on-surface-variant">
               <span>
@@ -543,15 +543,15 @@ export function CartDrawer() {
             <Link
               href="/checkout"
               onClick={closeCart}
-              className="w-full py-3.5 px-5 rounded-full bg-primary-container text-on-primary flex items-center justify-between shadow-[0_12px_28px_-6px_rgba(122,97,72,0.38)] hover:opacity-95 active:scale-[0.98] transition-all group"
+              className="w-full py-3.5 px-5 rounded-full bg-primary-container text-on-primary flex items-center justify-between shadow-[0_12px_28px_-6px_rgba(0,0,0,0.65)] hover:opacity-95 active:scale-[0.98] transition-all group"
             >
               <div className="flex items-center gap-2">
-                <LockOpen className="w-4 h-4 text-primary-fixed group-hover:rotate-12 transition-transform" />
+                <LockOpen className="w-4 h-4 text-on-primary group-hover:rotate-12 transition-transform" />
                 <span className="text-xs tracking-[0.16em] uppercase font-medium">
                   Proceed to Atelier Checkout
                 </span>
               </div>
-              <span className="font-serif text-lg tracking-wide text-primary-fixed">
+              <span className="font-serif text-lg tracking-wide text-on-primary">
                 {formatINR(cartSubtotal)}
               </span>
             </Link>

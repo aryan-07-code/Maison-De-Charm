@@ -110,7 +110,7 @@ export default function CharmsCatalogPage() {
             >
               <Sparkles
                 className={`w-3 h-3 ${
-                  active ? "text-primary-fixed" : "text-champagne"
+                  active ? "text-on-primary" : "text-champagne"
                 }`}
               />
               <span>{cat.label}</span>

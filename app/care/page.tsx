@@ -93,7 +93,7 @@ export default function CarePage() {
           href="/charms"
           className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-primary-container text-on-primary text-xs uppercase tracking-[0.18em] font-medium"
         >
-          <Feather className="w-4 h-4 text-primary-fixed" />
+          <Feather className="w-4 h-4 text-on-primary" />
           <span>Return to the Charm Vault</span>
         </Link>
       </div>

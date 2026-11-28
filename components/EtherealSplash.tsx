@@ -54,7 +54,7 @@ export function EtherealSplash() {
           e.stopPropagation();
           handleDismiss();
         }}
-        className="absolute top-6 right-6 z-20 px-3.5 py-1.5 rounded-full bg-white/75 backdrop-blur-md border border-champagne/40 text-cocoa text-xs font-medium tracking-[0.14em] uppercase flex items-center gap-1.5 hover:bg-white hover:border-champagne transition-all shadow-sm"
+        className="absolute top-6 right-6 z-20 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-champagne/40 text-primary text-xs font-medium tracking-[0.14em] uppercase flex items-center gap-1.5 hover:bg-white/20 hover:border-champagne transition-all shadow-sm"
       >
         <span>Skip</span>
         <ArrowRight className="w-3 h-3 text-champagne" />
@@ -66,37 +66,37 @@ export function EtherealSplash() {
         className="butterfly-path-1 absolute top-[24%] left-4 md:left-[28%] w-11 h-11 pointer-events-none opacity-0"
       >
         <svg
-          className="butterfly-wings w-full h-full drop-shadow-[0_2px_8px_rgba(200,173,141,0.4)]"
+          className="butterfly-wings w-full h-full drop-shadow-[0_2px_10px_rgba(210,218,232,0.35)]"
           fill="none"
           viewBox="0 0 100 100"
         >
           <path
             d="M50 50 C40 20, 10 10, 5 35 C0 55, 30 65, 50 50 Z"
-            fill="rgba(200, 173, 141, 0.3)"
-            stroke="#C8AD8D"
+            fill="rgba(210, 218, 232, 0.22)"
+            stroke="#D2DAE8"
             strokeWidth="1.2"
           />
           <path
             d="M50 50 C38 65, 15 75, 20 90 C25 100, 45 80, 50 50 Z"
-            fill="rgba(247, 235, 232, 0.45)"
-            stroke="#C8AD8D"
+            fill="rgba(240, 244, 250, 0.26)"
+            stroke="#D2DAE8"
             strokeWidth="1"
           />
           <path
             d="M50 50 C60 20, 90 10, 95 35 C100 55, 70 65, 50 50 Z"
-            fill="rgba(200, 173, 141, 0.3)"
-            stroke="#C8AD8D"
+            fill="rgba(210, 218, 232, 0.22)"
+            stroke="#D2DAE8"
             strokeWidth="1.2"
           />
           <path
             d="M50 50 C62 65, 85 75, 80 90 C75 100, 55 80, 50 50 Z"
-            fill="rgba(247, 235, 232, 0.45)"
-            stroke="#C8AD8D"
+            fill="rgba(240, 244, 250, 0.26)"
+            stroke="#D2DAE8"
             strokeWidth="1"
           />
-          <ellipse cx="50" cy="50" fill="#7A6148" rx="2" ry="12" />
-          <path d="M49 40 Q45 32 40 30" stroke="#7A6148" strokeWidth="0.8" />
-          <path d="M51 40 Q55 32 60 30" stroke="#7A6148" strokeWidth="0.8" />
+          <ellipse cx="50" cy="50" fill="#E6EAF2" rx="2" ry="12" />
+          <path d="M49 40 Q45 32 40 30" stroke="#B8C0CF" strokeWidth="0.8" />
+          <path d="M51 40 Q55 32 60 30" stroke="#B8C0CF" strokeWidth="0.8" />
         </svg>
       </div>
 
@@ -106,37 +106,37 @@ export function EtherealSplash() {
         className="butterfly-path-2 absolute bottom-[28%] right-4 md:right-[28%] w-10 h-10 pointer-events-none opacity-0"
       >
         <svg
-          className="butterfly-wings w-full h-full drop-shadow-[0_2px_8px_rgba(200,173,141,0.35)]"
+          className="butterfly-wings w-full h-full drop-shadow-[0_2px_10px_rgba(210,218,232,0.3)]"
           fill="none"
           viewBox="0 0 100 100"
         >
           <path
             d="M50 50 C40 22, 12 12, 8 36 C4 54, 32 64, 50 50 Z"
-            fill="rgba(247, 235, 232, 0.55)"
-            stroke="#C8AD8D"
+            fill="rgba(240, 244, 250, 0.28)"
+            stroke="#D2DAE8"
             strokeWidth="1.1"
           />
           <path
             d="M50 50 C40 64, 18 72, 22 86 C26 96, 44 78, 50 50 Z"
-            fill="rgba(200, 173, 141, 0.25)"
-            stroke="#C8AD8D"
+            fill="rgba(210, 218, 232, 0.2)"
+            stroke="#D2DAE8"
             strokeWidth="0.9"
           />
           <path
             d="M50 50 C60 22, 88 12, 92 36 C96 54, 68 64, 50 50 Z"
-            fill="rgba(247, 235, 232, 0.55)"
-            stroke="#C8AD8D"
+            fill="rgba(240, 244, 250, 0.28)"
+            stroke="#D2DAE8"
             strokeWidth="1.1"
           />
           <path
             d="M50 50 C60 64, 82 72, 78 86 C74 96, 56 78, 50 50 Z"
-            fill="rgba(200, 173, 141, 0.25)"
-            stroke="#C8AD8D"
+            fill="rgba(210, 218, 232, 0.2)"
+            stroke="#D2DAE8"
             strokeWidth="0.9"
           />
-          <ellipse cx="50" cy="50" fill="#7A6148" rx="1.8" ry="11" />
-          <path d="M49 41 Q44 33 39 31" stroke="#7A6148" strokeWidth="0.8" />
-          <path d="M51 41 Q56 33 61 31" stroke="#7A6148" strokeWidth="0.8" />
+          <ellipse cx="50" cy="50" fill="#E6EAF2" rx="1.8" ry="11" />
+          <path d="M49 41 Q44 33 39 31" stroke="#B8C0CF" strokeWidth="0.8" />
+          <path d="M51 41 Q56 33 61 31" stroke="#B8C0CF" strokeWidth="0.8" />
         </svg>
       </div>
 
@@ -147,7 +147,7 @@ export function EtherealSplash() {
             className="lily-glow-backdrop absolute -inset-10 rounded-full opacity-0"
             style={{
               background:
-                "radial-gradient(circle, rgba(200, 173, 141, 0.28) 0%, rgba(255, 252, 247, 0.05) 65%, transparent 100%)",
+                "radial-gradient(circle, rgba(210, 218, 232, 0.24) 0%, rgba(255, 255, 255, 0.04) 65%, transparent 100%)",
             }}
           />
 
@@ -160,8 +160,8 @@ export function EtherealSplash() {
                   top: p.top,
                   left: p.left,
                   background:
-                    "radial-gradient(circle, #FFF7D6 20%, #C8AD8D 80%)",
-                  boxShadow: "0 0 8px rgba(255, 235, 160, 0.85)",
+                    "radial-gradient(circle, #FFFFFF 20%, #B8C0CF 80%)",
+                  boxShadow: "0 0 8px rgba(226, 232, 240, 0.85)",
                   "--drift": p.drift,
                   "--duration": p.duration,
                   "--delay": p.delay,
@@ -171,26 +171,26 @@ export function EtherealSplash() {
           ))}
 
           {/* Closed Pearl Lily Bud */}
-          <div className="lily-bud-anim absolute inset-0 [mask-image:radial-gradient(circle,black_52%,transparent_75%)]">
+          <div className="lily-bud-anim absolute inset-0 [mask-image:radial-gradient(circle,black_46%,transparent_72%)]">
             <Image
               src="/images/lily-bud.jpg"
               alt="Closed pearl lily bud"
               fill
               sizes="256px"
               priority
-              className="object-contain mix-blend-multiply"
+              className="object-contain grayscale contrast-125 brightness-95 mix-blend-screen"
             />
           </div>
 
           {/* Luminous Blooming Lily */}
-          <div className="lily-bloom-anim absolute inset-0 opacity-0 [mask-image:radial-gradient(circle,black_52%,transparent_75%)]">
+          <div className="lily-bloom-anim absolute inset-0 opacity-0 [mask-image:radial-gradient(circle,black_46%,transparent_72%)]">
             <Image
               src="/images/lily-bloom.jpg"
               alt="Luminous blooming lily radiating starlight"
               fill
               sizes="256px"
               priority
-              className="object-contain mix-blend-multiply drop-shadow-[0_0_16px_rgba(200,173,141,0.45)]"
+              className="object-contain grayscale contrast-125 brightness-95 mix-blend-screen drop-shadow-[0_0_18px_rgba(220,226,238,0.38)]"
             />
           </div>
         </div>
@@ -199,7 +199,7 @@ export function EtherealSplash() {
         <div className="text-center flex flex-col items-center">
           <h1
             className="brand-title-reveal font-script text-5xl sm:text-6xl text-champagne leading-none opacity-0"
-            style={{ textShadow: "0 0 20px rgba(200, 173, 141, 0.4)" }}
+            style={{ textShadow: "0 0 22px rgba(210, 218, 232, 0.4)" }}
           >
             Maison De Charme
           </h1>

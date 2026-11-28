@@ -98,7 +98,7 @@ export function ShopByCharmSection({
             >
               <Icon
                 className={`w-3.5 h-3.5 ${
-                  active ? "text-primary-fixed" : "text-secondary"
+                  active ? "text-on-primary" : "text-secondary"
                 }`}
               />
               <span>{cat.label}</span>

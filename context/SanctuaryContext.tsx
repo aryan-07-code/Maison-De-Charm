@@ -128,8 +128,8 @@ export function launchStardustBurst(startX?: number, startY?: number) {
     star.style.width = `${Math.random() * 5 + 4}px`;
     star.style.height = star.style.width;
     star.style.borderRadius = "9999px";
-    star.style.backgroundColor = "#fbdebb";
-    star.style.boxShadow = "0 0 10px 2px rgba(200, 173, 141, 0.9)";
+    star.style.backgroundColor = "#e4e8f1";
+    star.style.boxShadow = "0 0 10px 2px rgba(210, 218, 232, 0.9)";
     star.style.pointerEvents = "none";
     star.style.zIndex = "9999";
     star.style.transition = "all 0.85s cubic-bezier(0.22, 1, 0.36, 1)";

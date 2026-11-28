@@ -45,7 +45,7 @@ export function ConciergeModal() {
       className="fixed inset-0 z-[75] flex items-center justify-center p-4 bg-inverse-surface/45 backdrop-blur-md"
     >
       <div className="fixed inset-0" onClick={closeConcierge} />
-      <div className="relative z-10 w-full max-w-md rounded-3xl bg-milky border border-champagne/35 shadow-[0_24px_60px_rgba(96,73,50,0.28)] p-6 flex flex-col gap-5">
+      <div className="relative z-10 w-full max-w-md rounded-3xl bg-milky border border-champagne/35 shadow-[0_24px_60px_rgba(0,0,0,0.75)] p-6 flex flex-col gap-5">
         <div className="flex items-start justify-between">
           <div className="flex items-center gap-3">
             <MaisonCrest className="w-10 h-10" />

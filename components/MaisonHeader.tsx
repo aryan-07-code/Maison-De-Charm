@@ -14,7 +14,6 @@ import {
   X,
 } from "lucide-react";
 import { useSanctuary } from "@/context/SanctuaryContext";
-import { FREE_SHIPPING_THRESHOLD, formatINR } from "@/lib/catalog";
 import { MaisonCrest } from "./MaisonCrest";
 
 const NAV_LINKS = [
@@ -29,7 +28,6 @@ export function MaisonHeader() {
   const pathname = usePathname();
   const {
     cartCount,
-    cartSubtotal,
     wishlistSlugs,
     openCart,
     openSearch,
@@ -38,25 +36,10 @@ export function MaisonHeader() {
   } = useSanctuary();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  const amountToShip = Math.max(0, FREE_SHIPPING_THRESHOLD - cartSubtotal);
-
   return (
     <>
-      {/* Persistent Announcement Ribbon */}
-      <aside className="sticky top-0 z-50 bg-sand/75 backdrop-blur-xl border-b border-champagne/25 text-center py-1.5 px-4 sm:px-8 text-[9.5px] sm:text-[11px] font-sans tracking-[0.1em] sm:tracking-[0.16em] text-primary uppercase flex items-center justify-center gap-1.5 sm:gap-2">
-        <span className="text-champagne font-serif text-xs shrink-0">✦</span>
-        <span className="truncate">
-          {cartSubtotal > 0 && amountToShip > 0
-            ? `Add ${formatINR(amountToShip)} for Free Shipping • Gift Tiers Active`
-            : cartSubtotal >= FREE_SHIPPING_THRESHOLD
-            ? "Free Fairy Shipping Unlocked • Gift Tiers Active"
-            : "Complimentary Gift Tiers • Free Shipping ₹1,499+"}
-        </span>
-        <span className="text-champagne font-serif text-xs shrink-0">✦</span>
-      </aside>
-
       {/* Main Floating Glassmorphic Top Navbar with Left & Right Padding */}
-      <header className="sticky top-[28px] sm:top-[30px] z-40 px-4 sm:px-8 lg:px-12 pt-2 pb-1.5 pointer-events-none bg-gradient-to-b from-surface/85 via-surface/30 to-transparent">
+      <header className="sticky top-0 z-40 px-4 sm:px-8 lg:px-12 pt-3 pb-1.5 pointer-events-none">
         <div className="pointer-events-auto max-w-6xl mx-auto h-14 sm:h-[4.25rem] px-4 sm:px-7 lg:px-9 rounded-full glass-navbar backdrop-blur-xl flex items-center justify-between gap-2 sm:gap-4 transition-all duration-300">
           {/* Left: Mobile Menu + Brand */}
           <div className="flex items-center gap-1.5 sm:gap-3 min-w-0">
@@ -64,7 +47,7 @@ export function MaisonHeader() {
               type="button"
               aria-label="Open Atelier Menu"
               onClick={() => setMobileMenuOpen(true)}
-              className="md:hidden w-8 h-8 -ml-0.5 flex items-center justify-center text-primary rounded-full hover:bg-white/60 transition-colors shrink-0"
+              className="md:hidden w-8 h-8 -ml-0.5 flex items-center justify-center text-primary rounded-full hover:bg-white/10 transition-colors shrink-0"
             >
               <Menu className="w-[18px] h-[18px]" />
             </button>
@@ -101,8 +84,8 @@ export function MaisonHeader() {
                   href={link.href}
                   className={`relative px-3.5 py-1.5 rounded-full text-xs font-sans uppercase tracking-[0.18em] transition-all duration-300 ${
                     active
-                      ? "bg-white/70 text-primary font-semibold shadow-[0_2px_10px_rgba(200,173,141,0.2)] border border-champagne/30"
-                      : "text-on-surface-variant hover:text-primary hover:bg-white/45 font-medium"
+                      ? "bg-white/14 text-primary font-semibold shadow-[0_2px_12px_rgba(0,0,0,0.45)] border border-champagne/35"
+                      : "text-on-surface-variant hover:text-primary hover:bg-white/10 font-medium"
                   }`}
                 >
                   {link.label}
@@ -117,7 +100,7 @@ export function MaisonHeader() {
               type="button"
               aria-label="Search Charms & Vessels"
               onClick={openSearch}
-              className="w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center text-primary rounded-full hover:bg-white/60 transition-colors"
+              className="w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center text-primary rounded-full hover:bg-white/10 transition-colors"
             >
               <Search className="w-[17px] h-[17px] text-secondary" />
             </button>
@@ -125,7 +108,7 @@ export function MaisonHeader() {
             <Link
               href="/keepsakes"
               aria-label="My Keepsakes Wishlist"
-              className="hidden sm:flex relative w-9 h-9 items-center justify-center text-primary rounded-full hover:bg-white/60 transition-colors"
+              className="hidden sm:flex relative w-9 h-9 items-center justify-center text-primary rounded-full hover:bg-white/10 transition-colors"
             >
               <Heart className="w-[17px] h-[17px]" />
               {wishlistSlugs.length > 0 && (
@@ -139,7 +122,7 @@ export function MaisonHeader() {
               type="button"
               aria-label="Open Sanctuary Shopping Bag"
               onClick={openCart}
-              className="relative w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center text-primary rounded-full hover:bg-white/60 transition-colors"
+              className="relative w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center text-primary rounded-full hover:bg-white/10 transition-colors"
             >
               <ShoppingBag className="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" />
               <span
@@ -155,7 +138,7 @@ export function MaisonHeader() {
               type="button"
               aria-label="Fairytale Concierge & Profile"
               onClick={openConcierge}
-              className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-primary text-on-primary flex items-center justify-center ml-0.5 shadow-[0_2px_10px_rgba(96,73,50,0.18)] hover:bg-primary-container transition-colors"
+              className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-primary text-on-primary flex items-center justify-center ml-0.5 shadow-[0_2px_12px_rgba(0,0,0,0.45)] hover:bg-primary-container transition-colors"
             >
               <User className="w-4 h-4" />
             </button>

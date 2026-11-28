@@ -33,7 +33,7 @@ export function SearchModal() {
       className="fixed inset-0 z-[75] flex items-start justify-center pt-16 sm:pt-24 px-4 bg-inverse-surface/45 backdrop-blur-md"
     >
       <div className="fixed inset-0" onClick={closeSearch} />
-      <div className="relative z-10 w-full max-w-2xl rounded-3xl bg-milky/95 backdrop-blur-xl border border-champagne/35 shadow-[0_24px_60px_rgba(96,73,50,0.28)] overflow-hidden">
+      <div className="relative z-10 w-full max-w-2xl rounded-3xl bg-milky/95 backdrop-blur-xl border border-champagne/35 shadow-[0_24px_60px_rgba(0,0,0,0.75)] overflow-hidden">
         <div className="p-4 sm:p-5 border-b border-champagne/20 flex items-center gap-3">
           <Search className="w-5 h-5 text-champagne shrink-0" />
           <input

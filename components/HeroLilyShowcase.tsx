@@ -57,7 +57,7 @@ export function HeroLilyShowcase({ children }: { children: React.ReactNode }) {
   return (
     <section
       aria-label="Maison De Charme Hero Showcase"
-      className="relative -mt-[70px] sm:-mt-[82px] w-full min-h-[calc(100dvh-28px)] sm:min-h-[calc(100dvh-30px)] flex flex-col justify-center overflow-hidden bg-[#1a130e] border-b border-champagne/35"
+      className="relative -mt-[74px] sm:-mt-[86px] w-full min-h-[100dvh] flex flex-col justify-center overflow-hidden bg-[#1a130e] border-b border-champagne/35"
     >
       {/* Full-Screen Blooming Lilies Background Video */}
       <div className="absolute inset-0 z-0 overflow-hidden">

@@ -57,7 +57,7 @@ export default function HomePage() {
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#fffcf7] text-[#3d2e1e] px-8 py-3 sm:py-3.5 rounded-full text-xs font-semibold tracking-[0.18em] uppercase shadow-[0_12px_32px_rgba(0,0,0,0.38)] hover:bg-[#f7ebe8] transition-all active:scale-95"
             >
               <span>Enter the Maison</span>
-              <span className="text-champagne">✦</span>
+              <span className="text-[#c8ad8d]">✦</span>
             </a>
 
             <Link

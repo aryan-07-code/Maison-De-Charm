@@ -283,9 +283,9 @@ export default function CheckoutPage() {
 
             <button
               type="submit"
-              className="w-full py-4 rounded-full bg-primary-container hover:bg-primary text-on-primary text-xs uppercase tracking-[0.2em] font-medium flex items-center justify-center gap-2 shadow-[0_14px_30px_-8px_rgba(122,97,72,0.4)] transition-all active:scale-95"
+              className="w-full py-4 rounded-full bg-primary-container hover:bg-primary text-on-primary text-xs uppercase tracking-[0.2em] font-medium flex items-center justify-center gap-2 shadow-[0_14px_30px_-8px_rgba(0,0,0,0.65)] transition-all active:scale-95"
             >
-              <Lock className="w-4 h-4 text-primary-fixed" />
+              <Lock className="w-4 h-4 text-on-primary" />
               <span>Complete Fairytale Order — {formatINR(grandTotal)}</span>
             </button>
           </div>

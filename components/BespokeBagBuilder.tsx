@@ -182,7 +182,7 @@ export function BespokeBagBuilder({
                 top: charm.pinPosition.top,
                 left: charm.pinPosition.left,
               }}
-              className="absolute -translate-x-1/2 -translate-y-1/2 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-surface-container-lowest/95 shadow-[0_6px_18px_rgba(96,73,50,0.28)] border-2 border-white p-0.5 transition-all duration-300 animate-in fade-in zoom-in-75"
+              className="absolute -translate-x-1/2 -translate-y-1/2 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-surface-container-lowest/95 shadow-[0_6px_18px_rgba(0,0,0,0.6)] border-2 border-champagne/80 p-0.5 transition-all duration-300 animate-in fade-in zoom-in-75"
             >
               <div className="relative w-full h-full rounded-full overflow-hidden">
                 <Image
@@ -352,7 +352,7 @@ export function BespokeBagBuilder({
             <button
               type="button"
               onClick={handleAddBespokeToCart}
-              className={`w-full h-12 rounded-full text-xs tracking-[0.18em] uppercase font-medium flex items-center justify-center gap-2 shadow-[0_12px_24px_-6px_rgba(122,97,72,0.32)] active:scale-95 transition-all ${
+              className={`w-full h-12 rounded-full text-xs tracking-[0.18em] uppercase font-medium flex items-center justify-center gap-2 shadow-[0_12px_24px_-6px_rgba(0,0,0,0.65)] active:scale-95 transition-all ${
                 addedToBag
                   ? "bg-secondary text-on-secondary"
                   : "bg-primary-container text-on-primary hover:bg-primary"

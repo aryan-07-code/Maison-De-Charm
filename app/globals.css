@@ -1,65 +1,65 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-background: #fcf9f4;
-  --color-on-background: #1c1c19;
-  --color-surface: #fcf9f4;
-  --color-surface-dim: #dcdad5;
-  --color-surface-bright: #fcf9f4;
-  --color-surface-container-lowest: #ffffff;
-  --color-surface-container-low: #f6f3ee;
-  --color-surface-container: #f0ede9;
-  --color-surface-container-high: #eae8e3;
-  --color-surface-container-highest: #e5e2dd;
-  --color-surface-variant: #e5e2dd;
-  --color-on-surface: #1c1c19;
-  --color-on-surface-variant: #4e453d;
-  --color-inverse-surface: #31302d;
-  --color-inverse-on-surface: #f3f0eb;
-  --color-outline: #80756c;
-  --color-outline-variant: #d2c4b9;
-  --color-surface-tint: #725a41;
+  --color-background: #070709;
+  --color-on-background: #f2f4f8;
+  --color-surface: #070709;
+  --color-surface-dim: #040406;
+  --color-surface-bright: #121318;
+  --color-surface-container-lowest: #0d0e12;
+  --color-surface-container-low: #13151b;
+  --color-surface-container: #191c23;
+  --color-surface-container-high: #20242c;
+  --color-surface-container-highest: #282d37;
+  --color-surface-variant: #22262f;
+  --color-on-surface: #f2f4f8;
+  --color-on-surface-variant: #b2b8c4;
+  --color-inverse-surface: #000000;
+  --color-inverse-on-surface: #f2f4f8;
+  --color-outline: #7c8391;
+  --color-outline-variant: #323743;
+  --color-surface-tint: #c6cdd9;
 
-  --color-primary: #604932;
-  --color-on-primary: #ffffff;
-  --color-primary-container: #7a6148;
-  --color-on-primary-container: #ffdec0;
-  --color-inverse-primary: #e1c1a3;
-  --color-primary-fixed: #feddbd;
-  --color-primary-fixed-dim: #e1c1a3;
-  --color-on-primary-fixed: #291805;
-  --color-on-primary-fixed-variant: #59422c;
+  --color-primary: #eef1f7;
+  --color-on-primary: #07080a;
+  --color-primary-container: #d6dce7;
+  --color-on-primary-container: #07080a;
+  --color-inverse-primary: #272b34;
+  --color-primary-fixed: #e3e8f1;
+  --color-primary-fixed-dim: #bfc6d4;
+  --color-on-primary-fixed: #07080a;
+  --color-on-primary-fixed-variant: #1f232b;
 
-  --color-secondary: #705b40;
-  --color-on-secondary: #ffffff;
-  --color-secondary-container: #fbdebb;
-  --color-on-secondary-container: #776145;
-  --color-secondary-fixed: #fbdebb;
-  --color-secondary-fixed-dim: #dec2a1;
-  --color-on-secondary-fixed: #271904;
-  --color-on-secondary-fixed-variant: #57432a;
+  --color-secondary: #9fa6b5;
+  --color-on-secondary: #07080a;
+  --color-secondary-container: #22262f;
+  --color-on-secondary-container: #e4e8f1;
+  --color-secondary-fixed: #dfe4ed;
+  --color-secondary-fixed-dim: #b4bccb;
+  --color-on-secondary-fixed: #07080a;
+  --color-on-secondary-fixed-variant: #232730;
 
-  --color-tertiary: #544c4a;
-  --color-on-tertiary: #ffffff;
-  --color-tertiary-container: #6c6462;
-  --color-on-tertiary-container: #eee2df;
-  --color-tertiary-fixed: #ece0dd;
-  --color-tertiary-fixed-dim: #cfc4c1;
-  --color-on-tertiary-fixed: #201a19;
-  --color-on-tertiary-fixed-variant: #4c4543;
+  --color-tertiary: #8d94a3;
+  --color-on-tertiary: #07080a;
+  --color-tertiary-container: #2c303a;
+  --color-on-tertiary-container: #e8ecf3;
+  --color-tertiary-fixed: #dce1ea;
+  --color-tertiary-fixed-dim: #b8bfcd;
+  --color-on-tertiary-fixed: #07080a;
+  --color-on-tertiary-fixed-variant: #262a33;
 
-  --color-error: #ba1a1a;
-  --color-on-error: #ffffff;
-  --color-error-container: #ffdad6;
-  --color-on-error-container: #93000a;
+  --color-error: #ff8e8e;
+  --color-on-error: #290606;
+  --color-error-container: #5c1818;
+  --color-on-error-container: #ffdada;
 
-  --color-milky: #fffcf7;
-  --color-angel: #fdfdff;
-  --color-champagne: #c8ad8d;
-  --color-cocoa: #7a6148;
-  --color-blush: #f7ebe8;
-  --color-sand: #efe9e0;
-  --color-charcoal: #2d2825;
+  --color-milky: #0c0d10;
+  --color-angel: #f7f9fc;
+  --color-champagne: #c6cdd9;
+  --color-cocoa: #e2e6ef;
+  --color-blush: #191c22;
+  --color-sand: #13151a;
+  --color-charcoal: #050507;
 
   --font-serif: var(--font-eb-garamond), Georgia, serif;
   --font-sans: var(--font-outfit), system-ui, -apple-system, sans-serif;
@@ -73,8 +73,8 @@
   }
 
   body {
-    background-color: #fcf9f4;
-    color: #1c1c19;
+    background-color: #070709;
+    color: #f2f4f8;
     font-family: var(--font-outfit), system-ui, sans-serif;
     overflow-x: hidden;
     -webkit-tap-highlight-color: transparent;
@@ -97,32 +97,32 @@
   padding-top: env(safe-area-inset-top, 0px);
 }
 
-/* Ethereal Celestial Atelier Surfaces */
+/* Noir & Sterling Silver Glass Surfaces */
 .glass-card {
-  background: rgba(255, 252, 247, 0.78);
+  background: rgba(15, 17, 22, 0.78);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(200, 173, 141, 0.28);
+  border: 1px solid rgba(198, 205, 217, 0.2);
 }
 
 .glass-navbar {
   background: linear-gradient(
     135deg,
-    rgba(255, 253, 250, 0.84) 0%,
-    rgba(255, 252, 247, 0.74) 55%,
-    rgba(247, 235, 232, 0.78) 100%
+    rgba(20, 22, 28, 0.86) 0%,
+    rgba(11, 12, 16, 0.78) 55%,
+    rgba(25, 28, 35, 0.84) 100%
   );
   -webkit-backdrop-filter: blur(20px);
   backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(226, 232, 240, 0.2);
   box-shadow:
-    0 12px 36px -8px rgba(122, 97, 72, 0.16),
-    0 0 0 1px rgba(200, 173, 141, 0.32),
-    inset 0 1px 1px rgba(255, 255, 255, 0.94);
+    0 14px 38px -8px rgba(0, 0, 0, 0.7),
+    0 0 0 1px rgba(198, 205, 217, 0.14),
+    inset 0 1px 1px rgba(255, 255, 255, 0.14);
 }
 
 .ethereal-halo {
-  box-shadow: 0 16px 36px -8px rgba(200, 173, 141, 0.2);
+  box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.55), 0 0 24px -6px rgba(198, 205, 217, 0.14);
 }
 
 .halo-hover {
@@ -131,7 +131,7 @@
 }
 .halo-hover:hover {
   transform: translateY(-2px);
-  box-shadow: 0 20px 48px -6px rgba(200, 173, 141, 0.32);
+  box-shadow: 0 22px 48px -8px rgba(0, 0, 0, 0.75), 0 0 28px -4px rgba(198, 205, 217, 0.22);
 }
 
 .cathedral-arch {

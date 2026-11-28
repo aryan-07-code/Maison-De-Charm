@@ -202,16 +202,16 @@ export function TodaysCharmCloche() {
               title="Tap to lift glass cloche and hear celestial chimes"
               className={`relative w-56 h-72 rounded-t-full rounded-b-xl border-2 border-outline-variant/35 bg-gradient-to-b from-surface-container-lowest/80 via-surface-container-lowest/45 to-surface-container-low/75 backdrop-blur-md flex flex-col items-center justify-center p-3 transition-all duration-700 ease-out overflow-hidden cursor-pointer select-none group ${
                 isLifted
-                  ? "-translate-y-6 scale-[1.03] shadow-[0_24px_48px_-8px_rgba(200,173,141,0.45)]"
-                  : "shadow-[0_12px_28px_-6px_rgba(200,173,141,0.25)]"
+                  ? "-translate-y-6 scale-[1.03] shadow-[0_24px_48px_-8px_rgba(0,0,0,0.75)]"
+                  : "shadow-[0_12px_28px_-6px_rgba(0,0,0,0.55)]"
               }`}
             >
               <div className="absolute -top-3 left-1/2 -translate-x-1/2 w-7 h-7 rounded-full border border-outline-variant/40 bg-surface-container-lowest shadow-sm flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                 <Star className="w-3.5 h-3.5 text-champagne fill-champagne/40" />
               </div>
-              <div className="absolute inset-2 rounded-t-full border border-white/60 pointer-events-none" />
+              <div className="absolute inset-2 rounded-t-full border border-champagne/40 pointer-events-none" />
 
-              <div className="relative w-36 h-36 rounded-full overflow-hidden shadow-[0_8px_20px_-4px_rgba(200,173,141,0.25)] bg-surface-container-low">
+              <div className="relative w-36 h-36 rounded-full overflow-hidden shadow-[0_8px_20px_-4px_rgba(0,0,0,0.5)] bg-surface-container-low">
                 <Image
                   src={dailyProduct.image}
                   alt={dailyProduct.name}
@@ -235,7 +235,7 @@ export function TodaysCharmCloche() {
             </button>
 
             {/* Pedestal Base */}
-            <div className="w-64 h-3 bg-gradient-to-r from-outline-variant/20 via-primary-container/45 to-outline-variant/20 rounded-full shadow-[0_4px_12px_rgba(96,73,50,0.16)] -mt-1 z-10" />
+            <div className="w-64 h-3 bg-gradient-to-r from-outline-variant/20 via-primary-container/45 to-outline-variant/20 rounded-full shadow-[0_4px_12px_rgba(0,0,0,0.4)] -mt-1 z-10" />
             <div className="w-72 h-1.5 bg-outline-variant/30 rounded-full -mt-0.5" />
           </div>
 
@@ -307,7 +307,7 @@ export function TodaysCharmCloche() {
             <button
               type="button"
               onClick={handleClaim}
-              className={`mt-4 w-full h-12 rounded-full font-medium text-xs tracking-[0.18em] uppercase flex items-center justify-center gap-2 shadow-[0_12px_24px_-6px_rgba(122,97,72,0.3)] active:scale-95 transition-all ${
+              className={`mt-4 w-full h-12 rounded-full font-medium text-xs tracking-[0.18em] uppercase flex items-center justify-center gap-2 shadow-[0_12px_24px_-6px_rgba(0,0,0,0.65)] active:scale-95 transition-all ${
                 justAdded
                   ? "bg-secondary text-on-secondary"
                   : "bg-primary-container text-on-primary hover:bg-primary"

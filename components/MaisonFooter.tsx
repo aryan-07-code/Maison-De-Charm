@@ -42,7 +42,7 @@ export function MaisonFooter() {
     <footer className="relative z-10 border-t border-champagne/20 bg-surface-container-low/50 pt-12 pb-28 md:pb-14 px-4 sm:px-6 mt-12">
       <div className="max-w-5xl mx-auto flex flex-col gap-10">
         {/* Newsletter: Join the Fairy Circle */}
-        <section className="glass-card rounded-3xl p-6 sm:p-8 text-center border border-champagne/30 shadow-[0_16px_36px_-8px_rgba(200,173,141,0.16)] max-w-2xl mx-auto w-full">
+        <section className="glass-card rounded-3xl p-6 sm:p-8 text-center border border-champagne/30 shadow-[0_16px_36px_-8px_rgba(0,0,0,0.55)] max-w-2xl mx-auto w-full">
           <Sparkles className="w-6 h-6 text-champagne mx-auto mb-2" />
           <h3 className="font-serif text-2xl sm:text-3xl text-primary font-normal">
             Join the Fairy Circle

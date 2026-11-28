@@ -119,7 +119,7 @@ export function ProductDetailClient({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         {/* Left: Cathedral Arch Showcase & Gallery */}
         <section className="lg:col-span-6 flex flex-col space-y-4">
-          <div className="relative w-full rounded-t-[7rem] rounded-b-2xl overflow-hidden bg-surface-container-low shadow-[0_16px_36px_-8px_rgba(200,173,141,0.22)]">
+          <div className="relative w-full rounded-t-[7rem] rounded-b-2xl overflow-hidden bg-surface-container-low shadow-[0_16px_36px_-8px_rgba(0,0,0,0.6)]">
             <div className="absolute inset-0 bg-gradient-to-b from-surface-bright/65 via-transparent to-primary/10 pointer-events-none" />
 
             {/* Top Badges */}
@@ -389,9 +389,9 @@ export function ProductDetailClient({
               <button
                 type="button"
                 onClick={handleAddMain}
-                className="flex-1 py-4 px-5 rounded-full bg-primary-container hover:bg-primary text-on-primary text-xs uppercase tracking-[0.18em] font-medium shadow-[0_16px_36px_-8px_rgba(122,97,72,0.35)] active:scale-[0.98] transition-all flex items-center justify-center gap-2"
+                className="flex-1 py-4 px-5 rounded-full bg-primary-container hover:bg-primary text-on-primary text-xs uppercase tracking-[0.18em] font-medium shadow-[0_16px_36px_-8px_rgba(0,0,0,0.65)] active:scale-[0.98] transition-all flex items-center justify-center gap-2"
               >
-                <ChevronLeft className="w-4 h-4 text-primary-fixed" />
+                <ChevronLeft className="w-4 h-4 text-on-primary" />
                 <span>Add to Cart — {formatINR(lineTotal)}</span>
               </button>
             </div>
@@ -508,7 +508,7 @@ export function ProductDetailClient({
             return (
               <div
                 key={comp.slug}
-                className="glass-card rounded-2xl p-3 flex flex-col justify-between shadow-[0_12px_28px_-6px_rgba(200,173,141,0.14)]"
+                className="glass-card rounded-2xl p-3 flex flex-col justify-between shadow-[0_12px_28px_-6px_rgba(0,0,0,0.5)]"
               >
                 <div>
                   <Link
